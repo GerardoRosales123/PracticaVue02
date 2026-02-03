@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Css/bootstrap.min.css">
+    <link rel="stylesheet" href="../Css/estilos.css">
+    <title>Almacén de Ropa</title>
+</head>
+<body>
+  <div id="componente" class="contenedor">
+    <header>
+      <h1>Práctica Vue 02</h1>
+      <h2>Almacén de ropa</h2>
+    </header>
+
+    <section class="cont2">
+        
+        <div class="caja">
+            <label>Nombre</label>
+            <input type="text" v-model="nombre" class="form-control" />
+        </div>
+
+        <div class="caja">
+            <label>Cantidad</label>
+            <input type="number" v-model.number="cantidad" class="form-control" />
+        </div>
+
+        <div class="caja">
+            <label>Precio</label>
+            <input type="number" v-model.number="precio" class="form-control" />
+        </div>
+
+        <button @click="guardar" class="btn btn-primary mt-2">Agregar</button>
+    </section>
+
+    <section class="contenedor2">
+        
+        <table class="table" v-if="productos.length > 0">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr v-for="(producto, index) in productos" :key="index">
+                    <td>{{ producto.nombre }}</td>
+                    <td>{{ producto.cantidad }}</td>
+                    <td>${{ producto.precio }}</td>
+                    <td>
+                        <button @click="eliminar(index)" class="btn btn-danger btn-sm">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p v-else>No hay prendas registradas.</p>
+
+        
+        <div v-show="productos.length > 0" class="cont3">
+            <h4>Total de prendas: {{ totalCantidad }}</h4>
+            <h4>Total a pagar: ${{ totalAPagar }}</h4>
+        </div>
+    </section>
+
+    <script src="../Js/vue.js"></script>
+    <script src="../Js/script.js"></script>
+  </div>
+</body>
+</html>

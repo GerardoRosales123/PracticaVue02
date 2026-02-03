@@ -1,0 +1,76 @@
+/* Fondo general */
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Centrar todo el contenido */
+.contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Títulos */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1,
+header h2 {
+    color: #1b5e20; /* verde oscuro */
+    font-weight: bold;
+}
+
+/* Formulario */
+.cont2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.caja {
+    width: 250px;
+}
+
+.caja label {
+    color: #1b5e20; /* verde oscuro */
+    font-weight: bold;
+}
+
+/* Botón Agregar */
+.btn-primary {
+    background-color: #2e7d32; /* verde */
+    border: none;
+    height: 38px;
+    align-self: end;
+}
+
+.btn-primary:hover {
+    background-color: #1b5e20;
+}
+
+/* Tabla (verde claro) */
+.table {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.table thead {
+    background-color: #a5d6a7; /* verde claro */
+}
+
+.table tbody tr {
+    background-color: #e8f5e9; /* verde muy claro */
+}
+
+/* Totales */
+.cont3 {
+    text-align: center;
+    margin-top: 15px;
+    color: #1b5e20; /* verde oscuro */
+    font-weight: bold;
+}
